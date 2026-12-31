@@ -85,7 +85,7 @@ The analysis aims to answer the following questions:
 
 ### 🧹 Data Cleaning and Preparation in Power Query
 
-* Checked data types for all columns.
+* Verified column headers and checked data types for all columns.
 * Checked uniqueness of primary keys (`Customer ID`, `ZIP Code`).
 * Normalized structural nulls & blanks:
   * Replaced empty strings/nulls in `Offer` with `"None"`.
