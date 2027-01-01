@@ -105,7 +105,7 @@ The analysis aims to answer the following questions:
 ### 📐 DAX Measures
 
 * **Page 1:** `Total Customers`, `Joined Customers`, `Churned Customers`, `Stayed Customers`, `Churn Rate %`, `Total Revenue`, `Revenue Lost to Churn`, `Revenue Lost Share %`, `Monthly Revenue`, `Monthly Revenue Lost`
-* **Page 2:** `Average Age`, `Married %`, `Average Dependents`, `Average Referrals`, `Average Tenure`, `Average Monthly Charge`, `Month-to-Month Share %`, `Fiber Optic Share %`, `Bank Withdrawal Share %`, `Paperless Billing Share %`, `% of All Churn`
+* **Page 2:** `Average Age`, `Married %`, `Average Dependents`, `Average Referrals`, `Average Tenure`, `Average Monthly Charge`, `Month-to-Month Share %`, `Fiber Optic Share %`, `% of All Churn`
 * **Page 3:** Service-based add-on churn measures filtered to active **Internet Service** subscribers to prevent non-internet accounts from distorting the `"No"` cohort.
 * **Page 4:** `High-Value Monthly Charge`, `High-Value Cutoff (Monthly)`, `High-Value Customers`, `High-Value Churned`, `High-Value Churn Rate %`, `High-Value Revenue Lost`, `Monthly High-Churn Revenue Lost`, `% of All High-Value Churn`, `Recommended Action`
 
